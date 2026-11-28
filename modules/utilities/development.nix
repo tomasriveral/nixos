@@ -36,7 +36,7 @@
       gnupg
       pinentry-curses
       inputs.nixpkgs-notifier.packages.${pkgs.system}.default
-      inputs.patent.packages.${pkgs.system}.default
+      #inputs.patent.packages.${pkgs.system}.default # broken
     ];
   };
   flake.homeModules.development = _: {

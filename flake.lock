@@ -295,30 +295,6 @@
         "type": "github"
       }
     },
-    "patent": {
-      "inputs": {
-        "flake-utils": [
-          "flake-utils"
-        ],
-        "nixpkgs": [
-          "nixpkgs-unstable"
-        ],
-        "rust-overlay": "rust-overlay"
-      },
-      "locked": {
-        "lastModified": 1794460814,
-        "narHash": "sha256-wlNqLQI1SiCmWQbdvCyjJs/73toPYz2BzUzbUApfxWc=",
-        "owner": "r14dd",
-        "repo": "patent",
-        "rev": "9c6dd30e493e5cf85ee43149171795a92e8c7643",
-        "type": "github"
-      },
-      "original": {
-        "owner": "r14dd",
-        "repo": "patent",
-        "type": "github"
-      }
-    },
     "quickshell": {
       "inputs": {
         "nixpkgs": [
@@ -356,29 +332,7 @@
         ],
         "nixpkgs-notifier": "nixpkgs-notifier",
         "nixpkgs-unstable": "nixpkgs-unstable",
-        "notewrapper": "notewrapper",
-        "patent": "patent"
-      }
-    },
-    "rust-overlay": {
-      "inputs": {
-        "nixpkgs": [
-          "patent",
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1780888890,
-        "narHash": "sha256-MUQPFiskEENaJ2N82TRIqpKlHXGXJJkPfKH6W788oQo=",
-        "owner": "oxalica",
-        "repo": "rust-overlay",
-        "rev": "7d5f8d75fc195a236b46633d7679139698aeb35f",
-        "type": "github"
-      },
-      "original": {
-        "owner": "oxalica",
-        "repo": "rust-overlay",
-        "type": "github"
+        "notewrapper": "notewrapper"
       }
     },
     "systems": {
