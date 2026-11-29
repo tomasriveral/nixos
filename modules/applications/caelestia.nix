@@ -1,12 +1,14 @@
 {self, ...}: {
-  flake.nixosModules.caelestia = {pkgs, ...}: {
+  flake.nixosModules.caelestia = {pkgs-unstable, ...}: {
     qt.enable = true;
     # to resolve this https://wiki.nixos.org/wiki/Home_Manager#I_cannot_set_GNOME_or_Gtk_themes_via_Home_Manager
     programs.dconf.enable = true;
 
-    environment.systemPackages = with pkgs; [
+    environment.systemPackages = with pkgs-unstable; [
       self.packages.${pkgs.system}.qtbatticon
       kdePackages.qtdeclarative # provides qmlls and other things
+      kdePackages.qt5compat
+      kdePackages.qtbase
       quickshell # we have it but adding it there solves "WARN qt.qpa.services: Failed to register with host portal QDBusError("org.freedesktop.portal.Error.Failed", "Could not register app ID: App info not found for 'org.quickshell'")"
     ];
   };
