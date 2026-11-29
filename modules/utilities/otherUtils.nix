@@ -16,12 +16,12 @@
         powertop
         fzf
         bottom # Cross-platform graphical process/system monitor with a customizable interface
-        tomato-c # pomodoro timer
+        #tomato-c # pomodoro timer # broken
         #hyprshot
         mailcap
         fuzzel
         usbutils # used for lsusb
-        self.packages.${pkgs.system}.custom-tomato
+        #self.packages.${pkgs.system}.custom-tomato # broken
         self.packages.${pkgs.system}.custom-syllabes
         pkgs-unstable.bitwarden-desktop
         fluffychat # matrix client

@@ -26,7 +26,7 @@
       pavucontrol # PulseAudio Volume Control
       mplayer # Movie player that supports many video formats
       krita # image edition
-      yt-dlp # some youtube downloader
+      #yt-dlp # some youtube downloader # curently broken
       vlc
       #mprisence # Highly customizable Discord Rich Presence for MPRIS media players on Linux
       #gif-for-cli # Render gifs as ASCII art in your cli
