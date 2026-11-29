@@ -27,5 +27,13 @@ in {
     };
 
     boot.loader.efi.canTouchEfiVariables = true;
+
+    boot.kernelParams = [
+      "quiet"
+      "splash"
+      "loglevel=3"
+      "rd.udev.log_level=3"
+      "systemd.show_status=false"
+    ];
   };
 }
