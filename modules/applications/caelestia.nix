@@ -433,9 +433,9 @@
           gpuType = "";
           #playerAliases: [ { "from": "com.github.th_ch.youtube_music", "to": "YT Music" } ]; # how to put this into nix language?
           weatherLocation = "Lausanne";
-          useFahrenheit = false;
-          useFahrenheitPerformance = false;
-          useTwelveHourClock = false;
+          weatherUnit = "Celsius";
+          sensorUnits = "Celsius";
+          clockFormat = "24-hour";
           smartScheme = false; # default true
           visualisersBars = 45;
         };
