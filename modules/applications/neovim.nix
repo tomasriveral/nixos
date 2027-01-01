@@ -1,72 +1,72 @@
 _: {
-  flake.homeModules.neovim = {pkgs-unstable, ...}: {
+  flake.homeModules.neovim = {pkgs, ...}: {
     programs.neovim = {
       withRuby = false;
       withPython3 = false;
       enable = true;
       vimAlias = false;
       viAlias = false;
-      package = pkgs-unstable.neovim-unwrapped; # required for unwrapped version
+      package = pkgs.neovim-unwrapped; # required for unwrapped version # this break smth
       plugins = [
-        pkgs-unstable.vimPlugins.vivify-vim
-        pkgs-unstable.vimPlugins.vimtex
-        pkgs-unstable.vimPlugins.zoxide-vim
-        #pkgs-unstable.vimPlugins.gruvbox
-        pkgs-unstable.vimPlugins.gruvbox-nvim
-        pkgs-unstable.vimPlugins.neovim-sensible
-        pkgs-unstable.vimPlugins.nvim-web-devicons
-        pkgs-unstable.vimPlugins.nvim-tree-lua
-        pkgs-unstable.vimPlugins.nvim-surround
-        pkgs-unstable.vimPlugins.floaterm
-        pkgs-unstable.vimPlugins.nvim-lspconfig
-        pkgs-unstable.vimPlugins.cmp-nvim-lsp
-        pkgs-unstable.vimPlugins.cmp-nvim-lsp-signature-help
-        pkgs-unstable.vimPlugins.cmp-under-comparator
-        pkgs-unstable.vimPlugins.cmp-buffer
-        pkgs-unstable.vimPlugins.cmp-path
-        pkgs-unstable.vimPlugins.cmp-cmdline
-        pkgs-unstable.vimPlugins.nvim-cmp
-        pkgs-unstable.vimPlugins.cmp-vsnip
-        pkgs-unstable.vimPlugins.vim-vsnip
-        pkgs-unstable.vimPlugins.dashboard-nvim
-        pkgs-unstable.vimPlugins.lualine-nvim
-        pkgs-unstable.vimPlugins.vim-nix
-        pkgs-unstable.vimPlugins.plenary-nvim
-        pkgs-unstable.vimPlugins.blink-ripgrep-nvim
-        pkgs-unstable.vimPlugins.nvim-treesitter
-        pkgs-unstable.vimPlugins.nvim-treesitter-parsers.rasi
-        pkgs-unstable.vimPlugins.nvim-treesitter-parsers.regex
-        pkgs-unstable.vimPlugins.nvim-treesitter-parsers.udev
-        pkgs-unstable.vimPlugins.nvim-treesitter-parsers.zsh
-        pkgs-unstable.vimPlugins.nvim-treesitter-parsers.c
-        pkgs-unstable.vimPlugins.nvim-treesitter-parsers.bibtex
-        pkgs-unstable.vimPlugins.nvim-treesitter-parsers.bash
-        pkgs-unstable.vimPlugins.nvim-treesitter-parsers.gitignore
-        pkgs-unstable.vimPlugins.nvim-treesitter-parsers.comment
-        pkgs-unstable.vimPlugins.nvim-treesitter-parsers.json
-        pkgs-unstable.vimPlugins.nvim-treesitter-parsers.hyprlang
-        pkgs-unstable.vimPlugins.nvim-treesitter-parsers.lua
-        pkgs-unstable.vimPlugins.nvim-treesitter-parsers.latex
-        pkgs-unstable.vimPlugins.nvim-treesitter-parsers.kitty
-        pkgs-unstable.vimPlugins.nvim-treesitter-parsers.markdown
-        pkgs-unstable.vimPlugins.nvim-treesitter-parsers.nix
-        pkgs-unstable.vimPlugins.nvim-treesitter-parsers.printf
-        pkgs-unstable.vimPlugins.nvim-treesitter-parsers.python
-        pkgs-unstable.vimPlugins.nvim-treesitter-parsers.sparql
-        pkgs-unstable.vimPlugins.lean-nvim
-        pkgs-unstable.vimPlugins.vim-ledger
-        pkgs-unstable.vimPlugins.telescope-nvim
-        pkgs-unstable.vimPlugins.nvim-scrollbar
-        pkgs-unstable.vimPlugins.promise-async
-        pkgs-unstable.vimPlugins.nvim-ufo
-        pkgs-unstable.vimPlugins.cheatsheet-nvim
-        pkgs-unstable.vimPlugins.popup-nvim
-        pkgs-unstable.vimPlugins.vim-visual-multi
-        pkgs-unstable.vimPlugins.fugit2-nvim
-        pkgs-unstable.vimPlugins.nvim-lastplace
-        pkgs-unstable.vimPlugins.runner-nvim # terminal
-        pkgs-unstable.vimPlugins.better-diagnostic-virtual-text
-        pkgs-unstable.vimPlugins.garbage-day-nvim
+        pkgs.vimPlugins.vivify-vim
+        pkgs.vimPlugins.vimtex
+        pkgs.vimPlugins.zoxide-vim
+        #pkge.vimPlugins.gruvbox
+        pkgs.vimPlugins.gruvbox-nvim
+        pkgs.vimPlugins.neovim-sensible
+        pkgs.vimPlugins.nvim-web-devicons
+        pkgs.vimPlugins.nvim-tree-lua
+        pkgs.vimPlugins.nvim-surround
+        pkgs.vimPlugins.floaterm
+        pkgs.vimPlugins.nvim-lspconfig
+        pkgs.vimPlugins.cmp-nvim-lsp
+        pkgs.vimPlugins.cmp-nvim-lsp-signature-help
+        pkgs.vimPlugins.cmp-under-comparator
+        pkgs.vimPlugins.cmp-buffer
+        pkgs.vimPlugins.cmp-path
+        pkgs.vimPlugins.cmp-cmdline
+        pkgs.vimPlugins.nvim-cmp
+        pkgs.vimPlugins.cmp-vsnip
+        pkgs.vimPlugins.vim-vsnip
+        pkgs.vimPlugins.dashboard-nvim
+        pkgs.vimPlugins.lualine-nvim
+        pkgs.vimPlugins.vim-nix
+        pkgs.vimPlugins.plenary-nvim
+        pkgs.vimPlugins.blink-ripgrep-nvim
+        pkgs.vimPlugins.nvim-treesitter
+        pkgs.vimPlugins.nvim-treesitter-parsers.rasi
+        pkgs.vimPlugins.nvim-treesitter-parsers.regex
+        pkgs.vimPlugins.nvim-treesitter-parsers.udev
+        pkgs.vimPlugins.nvim-treesitter-parsers.zsh
+        pkgs.vimPlugins.nvim-treesitter-parsers.c
+        pkgs.vimPlugins.nvim-treesitter-parsers.bibtex
+        pkgs.vimPlugins.nvim-treesitter-parsers.bash
+        pkgs.vimPlugins.nvim-treesitter-parsers.gitignore
+        pkgs.vimPlugins.nvim-treesitter-parsers.comment
+        pkgs.vimPlugins.nvim-treesitter-parsers.json
+        pkgs.vimPlugins.nvim-treesitter-parsers.hyprlang
+        pkgs.vimPlugins.nvim-treesitter-parsers.lua
+        pkgs.vimPlugins.nvim-treesitter-parsers.latex
+        pkgs.vimPlugins.nvim-treesitter-parsers.kitty
+        pkgs.vimPlugins.nvim-treesitter-parsers.markdown
+        pkgs.vimPlugins.nvim-treesitter-parsers.nix
+        pkgs.vimPlugins.nvim-treesitter-parsers.printf
+        pkgs.vimPlugins.nvim-treesitter-parsers.python
+        pkgs.vimPlugins.nvim-treesitter-parsers.sparql
+        pkgs.vimPlugins.lean-nvim
+        pkgs.vimPlugins.vim-ledger
+        pkgs.vimPlugins.telescope-nvim
+        pkgs.vimPlugins.nvim-scrollbar
+        pkgs.vimPlugins.promise-async
+        pkgs.vimPlugins.nvim-ufo
+        pkgs.vimPlugins.cheatsheet-nvim
+        pkgs.vimPlugins.popup-nvim
+        pkgs.vimPlugins.vim-visual-multi
+        pkgs.vimPlugins.fugit2-nvim
+        pkgs.vimPlugins.nvim-lastplace
+        pkgs.vimPlugins.runner-nvim # terminal
+        pkgs.vimPlugins.better-diagnostic-virtual-text
+        pkgs.vimPlugins.garbage-day-nvim
       ];
       initLua = ''
 
