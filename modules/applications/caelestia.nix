@@ -430,12 +430,12 @@
           brightnessIncrement = 0.1;
           maxVolume = 1.0;
           defaultPlayer = "Spotify";
-          gpuType = "";
+          gpuType = "Auto";
           #playerAliases: [ { "from": "com.github.th_ch.youtube_music", "to": "YT Music" } ]; # how to put this into nix language?
           weatherLocation = "Lausanne";
           weatherUnit = "Celsius";
           sensorUnits = "Celsius";
-          clockFormat = "24-hour";
+          clockFormat = "TwentyFourHour";
           smartScheme = false; # default true
           visualisersBars = 45;
         };
