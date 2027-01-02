@@ -31,6 +31,7 @@
       disk
       disk-laptop
       epfl
+      flameshot
       fonts
       gitBackup
       hardware-configuration-laptop
@@ -68,6 +69,7 @@
       development
       eza
       fastfetch
+      flameshot
       git
       gtk
       hyprland
