@@ -313,7 +313,7 @@ end
 hl.bind("CTRL + ALT + W", toggle_sidebar)
 hl.bind(mod .. " + L", hl.dsp.exec_cmd("caelestia shell lock lock"))
 hl.bind("F11", hl.dsp.exec_cmd("caelestia screenshot"))
-hl.bind(mod .. " + SHIFT + S", hl.dsp.exec_cmd("caelestia shell picker open"))
+hl.bind(mod .. " + SHIFT + S", hl.dsp.exec_cmd("flameshot gui"))
 hl.bind(mod .. " + CTRL + 6", close_other_windows)
 hl.bind("CTRL + ALT + 7", set_performance_mode)
 hl.bind("CTRL + ALT + 1", hl.dsp.exec_cmd("caelestia shell ipc drawers toggle sidebar"))
